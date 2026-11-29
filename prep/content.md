@@ -64,5 +64,17 @@ same as discord but mostly used for work.
     <h1>That is all what we need.</h1>
 
 ## Part B: possible future technology
-** VR Glasses**
-  * **Detail:** Future glasses that let you move website layouts around in mid air with your hands while an AI codes the website for you instantly.
+* **Future Idea 1: Custom HTML Code Organizer**
+  * Detail: A future coding tool that learns how a coder likes to organize their files and automatically fixes messy HTML tags to match their style.
+  * Detail: It puts sections like headers and buttons in the exact order and colors the coder likes best so they never get lost.
+  * Detail: Today's tools force everyone to use the exact same layout so this is way better because it adapts to your brain and saves a lot of time.
+* **Future Idea 2: 3D Hologram Code Display**
+  * Detail: A futuristic desk projector that turns your HTML and CSS code into a floating 3D hologram right above your desk instead of a flat screen.
+  * Detail: Coders can reach their hands into the air to spin the website around and pull apart different layers to see how every button and box is stacked.
+  * Detail: Today flat monitors only show a 2D picture so this makes spotting spacing bugs and building 3D websites way easier and more fun.
+* **Future Idea 3: Smart Website Design Coach**
+  * Detail: A futuristic feedback helper that watches your website while you build it and shows you different ways to organize your buttons and text.
+  * Detail: It predicts how real visitors will feel when they use your page and gives you instant layout options to try out with one click.
+  * Detail: Today coders have to guess if their design looks good or ask friends to test it so this gives you expert design advice right away.
+
+
