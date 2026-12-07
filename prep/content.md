@@ -76,5 +76,5 @@ same as discord but mostly used for work.
   * Detail: A futuristic feedback helper that watches your website while you build it and shows you different ways to organize your buttons and text.
   * Detail: It predicts how real visitors will feel when they use your page and gives you instant layout options to try out with one click.
   * Detail: Today coders have to guess if their design looks good or ask friends to test it so this gives you expert design advice right away.
-
+* **Smart watch with 3d big hologram display**
 
