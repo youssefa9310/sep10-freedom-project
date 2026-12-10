@@ -78,5 +78,5 @@ same as discord but mostly used for work.
   * Detail: Today coders have to guess if their design looks good or ask friends to test it so this gives you expert design advice right away.
 * **Smart Watch with 3D Hologram Display**
   * **Detail:** A wearable smartwatch that projects a large 3D hologram screen so developers can preview and adjust website designs anywhere.
-
+https://github.com/youssefa9310/sep10-freedom-project/blob/main/prep/Futuristic%20Smartwatch%20Holographic%20Website%20Editor.png?raw=true
 
