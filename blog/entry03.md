@@ -1,9 +1,9 @@
 # Entry 3
 ##### 12/20/2026
 
-Since my last blog post I finished brainstorming **Part B** and finalized all of my content for my **Web Design and Software Engineering** website. To come up with my Part B ideas I thought about annoying problems coders deal with today like messy Html tags and flat screens that make spacing mistakes hard to spot. Here is what I came up with for the future:
+Since my last blog post I finished brainstorming **Part B** and finalized all of my content for my **Web Design and Software Engineering** website. To come up with my Part B ideas I thought about annoying problems coders deal with. Here is what I came up with for the future:
 
-* **Custom HTML Code Organizer:** A coding tool that learns how you like to sort your files and automatically fixes messy HTML tags to match your personal style. It would be very useful for the Command Line thing that we are currently learning.
+* **Custom HTML Code Organizer:** A coding tool that learns how you like to sort your files based on your actions and automatically fixes messy HTML texts to match your typing style. It would be very useful for the Command Line thing that we are currently learning.
 * **3D Hologram Code Display & Smart Watch Editor:** A futuristic projector and smartwatch that turn your HTML and CSS code into a floating 3D hologram so you can spin your website around in the air and check every layer.
 * **Smart Website Design Coach:** A helper that watches your site while you buld it on platforms like [Code.org](https:code.org) or PickCode and gives you instant layout tips.
 
